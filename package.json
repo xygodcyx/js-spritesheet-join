@@ -1,0 +1,22 @@
+{
+  "name": "image-row-merger",
+  "version": "1.0.0",
+  "description": "将多个 row_xx 文件夹内的 PNG 图片按行合并为一张透明背景的大图",
+  "bin": "index.js",
+  "type": "module",
+  "scripts": {
+    "build": "pkg . --targets node18-win-x64 --output merged.exe"
+  },
+  "dependencies": {
+    "sharp": "^0.34.2"
+  },
+  "devDependencies": {
+    "pkg": "^5.8.1"
+  },
+  "pkg": {
+    "assets": [
+      "node_modules/sharp/build/Release/sharp-*",
+      "node_modules/sharp/vendor/**"
+    ]
+  }
+}
